@@ -334,21 +334,21 @@
     "bg": "transparent",
     "sm": true
   },
-  "tc3": {
+  "tc3b": {
     "w": 2304,
     "h": 1176,
     "mode": "FILL",
     "bg": "transparent",
     "sm": true
   },
-  "tc4": {
+  "tc4b": {
     "w": 2304,
     "h": 1176,
     "mode": "FILL",
     "bg": "transparent",
     "sm": true
   },
-  "tc5": {
+  "tc5b": {
     "w": 2304,
     "h": 1176,
     "mode": "FILL",
