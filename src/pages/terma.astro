@@ -1,6 +1,5 @@
 ---
 import CaseLayout from '../layouts/CaseLayout.astro';
-import Pic from '../components/Pic.astro';
 import Carousel from '../components/Carousel.astro';
 ---
 <CaseLayout
@@ -14,6 +13,17 @@ import Carousel from '../components/Carousel.astro';
       <p>Единственный UX/UI дизайнер проекта. Вела работу от начала до конца: проводила пользовательские исследования, проектировала сценарии, разрабатывала UI и передавала готовые макеты в разработку. Синхронизировала работу между маркетингом, инженерами, разработкой и стейкхолдерами. Продолжаю развитие сайта и новых страниц в соответствии с дизайн-системой.</p>
       <a class="lnk" href="https://www.terma.pro" target="_blank" rel="noopener">Запущенный сайт → terma.pro</a>
     </div>
+  </section>
+
+  <section class="sec sec--nob">
+    <Carousel label="Экраны нового сайта Terma" ar="1152/588" arMd="640/327" arSm="319/163"
+      slides={[
+        { k: 'tc1', alt: 'Мобильная версия нового сайта Terma' },
+        { k: 'tc2', alt: 'Главная страница' },
+        { k: 'tc3', alt: 'Каталог: драйкулеры' },
+        { k: 'tc4', alt: 'Карточка товара' },
+        { k: 'tc5', alt: 'Калькулятор подбора оборудования' },
+      ]} />
   </section>
 
   <section class="sec">
@@ -37,19 +47,10 @@ import Carousel from '../components/Carousel.astro';
     </ol>
   </section>
 
-  <section class="sec">
-    <div class="sec__head">
-      <h2>03 — До и после</h2>
-    </div>
-    <div class="ba ba--32 ba--terma">
-      <figure><figcaption>До</figcaption><Pic k="3b1e8285" ar="560/400" alt="Главная страница старого сайта Terma" /></figure>
-      <figure><figcaption>После</figcaption><Pic k="826cd632" ar="560/400" alt="Главная страница нового сайта Terma" /></figure>
-    </div>
-  </section>
 
   <section class="sec">
     <div class="sec__head">
-      <h2>04 — Ключевые моменты редизайна</h2>
+      <h2>03 — Ключевые моменты редизайна</h2>
     </div>
     <ol>
       <li>Создала главную страницу с чётким УТП.</li>
@@ -59,20 +60,11 @@ import Carousel from '../components/Carousel.astro';
       <li>Карточка товара стала максимально информативной: крупные фото, технические характеристики в удобной таблице, скачиваемая документация (PDF), кнопки CTA, формы обратной связи.</li>
       <li>Усилила страницы «О компании», добавила фото производства, страницу реализованных объектов по отраслям.</li>
     </ol>
-    <Carousel label="Экраны нового сайта Terma" ar="1152/588" arMd="640/327" arSm="319/163"
-      slides={[
-        { k: '0724d66c', alt: 'Главная страница' },
-        { k: '25a75349', alt: 'Каталог' },
-        { k: 'd833bb4b', alt: 'Карточка товара' },
-        { k: '41a3c277', alt: 'Страница сайта' },
-        { k: '3486b48f', alt: 'Калькулятор подбора' },
-        { k: 'af908ff9', alt: 'Личный кабинет' },
-      ]} />
   </section>
 
   <section class="sec sec--plain">
     <div class="sec__head">
-      <h2>05 — Итог работы</h2>
+      <h2>04 — Итог работы</h2>
     </div>
     <p>Редизайн значительно улучшил доступ клиентов и партнёров к информации о продуктах и услугах компании. Пользователи могут с лёгкостью находить необходимые данные об оборудовании, технологиях и предлагаемом сервисе, а также получать актуальную информацию о поддержке.</p>
     <div class="metrics">
